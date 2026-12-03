@@ -73,6 +73,6 @@ void main() {
     expect(friendly('[mock] Membership expired'), 'Membership expired');
     expect(friendly('Blocked by provider : 604 : Client not found'), 'Member not found');
     expect(friendly(null), 'Access denied');
-    expect(denialTableLength, 14);
+    expect(denialTableLength, 18);
   });
 }
