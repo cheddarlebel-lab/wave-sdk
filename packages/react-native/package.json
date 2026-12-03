@@ -5,11 +5,7 @@
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
-  "files": [
-    "dist",
-    "ios",
-    "android"
-  ],
+  "files": ["dist", "ios", "android"],
   "scripts": {
     "build": "tsc",
     "test": "vitest run"
