@@ -34,7 +34,7 @@ final class ConformanceTests: XCTestCase {
     func testDenialTableMatchesContract() throws {
         struct Row: Decodable { let sicm: String; let friendly: String }
         let rows = try JSONDecoder().decode([Row].self, from: vector("denial-mapping"))
-        XCTAssertEqual(rows.count, 14)
+        XCTAssertEqual(rows.count, 18)
         for row in rows {
             XCTAssertEqual(DenialMapping.friendly(row.sicm), row.friendly, "denial mismatch for \(row.sicm)")
         }

@@ -15,7 +15,7 @@ class ProtocolTest {
     }
 
     @Test fun denialTableHas14AndMaps() {
-        assertEquals(14, DenialMapping.table.size)
+        assertEquals(18, DenialMapping.table.size)
         assertEquals("Member not found", DenialMapping.friendly("Blocked by provider : 604 : Client not found"))
         assertEquals("Membership expired", DenialMapping.friendly("[mock] Membership expired"))
         assertEquals("Access denied", DenialMapping.friendly(null))
