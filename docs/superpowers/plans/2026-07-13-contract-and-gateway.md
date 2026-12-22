@@ -501,7 +501,7 @@ import { assert, assertEquals } from "https://deno.land/std@0.224.0/assert/mod.t
 import { mintToken, verifyToken, type Session } from "./wave-token.ts";
 
 const SECRET = "test-secret";
-const base: Session = { pid: "p1", sites: ["CBSM-2720"], mode: "live", exp: 1000 };
+const base: Session = { pid: "p1", sites: ["CBSM-0000"], mode: "live", exp: 1000 };
 
 Deno.test("round-trips a valid token", async () => {
   const t = await mintToken(base, SECRET);
